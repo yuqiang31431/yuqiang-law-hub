@@ -101,22 +101,21 @@ footer p,footer li{font-size:.84rem;color:var(--muted)}footer ul{padding-left:18
 .related{display:flex;flex-wrap:wrap;gap:9px}.related a{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:.86rem;color:var(--muted);font-weight:600}
 .related a:hover{border-color:var(--accent);color:var(--primary)}
 /* ===== premium lawyer profile ===== */
-.about-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:54px;align-items:center}
+.about-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:54px;align-items:start}
 .name-cn{font-size:1.35rem;letter-spacing:.34em;color:var(--accent);font-weight:600;margin:.1em 0 .4em}
 .gold-rule{width:66px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--accent),rgba(168,132,47,0));margin:20px 0 22px}
 .stat-strip{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--line);gap:1px;margin-top:32px}
 .stat{background:var(--surface);padding:20px 12px;text-align:center}
 .stat b{display:block;font-family:Georgia,serif;font-size:1.5rem;color:var(--primary);line-height:1.1}
 .stat span{display:block;margin-top:7px;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
-.portrait-frame{position:relative;max-width:380px;margin:6px auto 0}
-.portrait-frame:before{content:"";position:absolute;right:-16px;top:16px;bottom:-16px;left:16px;border:2px solid var(--accent);border-radius:22px;opacity:.55}
-.portrait-frame img{position:relative;width:100%;border-radius:20px;display:block;box-shadow:var(--shadow);aspect-ratio:2/3;object-fit:cover}
+.portrait-frame{position:relative;width:100%;max-width:380px;margin:0;justify-self:end}
+.portrait-frame img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 14%;border-radius:22px;display:block;border:1px solid rgba(168,132,47,.28);box-shadow:0 24px 60px rgba(15,32,54,.20)}
 .about-body{display:grid;grid-template-columns:1.45fr .85fr;gap:36px;align-items:start}
 .profile-aside{display:grid;gap:18px;align-content:start}
 .quote{font-family:Georgia,serif;font-size:1.22rem;line-height:1.55;font-style:italic;color:var(--primary);border-left:3px solid var(--accent);padding:4px 0 4px 24px;margin:24px 0}
 ul.tight{margin:0}ul.tight li{margin-bottom:9px}
 .official-link{font-weight:700;color:var(--primary)}
-@media(max-width:920px){.about-grid{grid-template-columns:1fr;gap:38px}.portrait-frame{max-width:300px}.stat-strip{grid-template-columns:repeat(2,1fr)}.about-body{grid-template-columns:1fr}.profile-aside{position:static}}
+@media(max-width:920px){.about-grid{grid-template-columns:1fr;gap:38px}.portrait-frame{max-width:320px;margin:0 auto;justify-self:center}.stat-strip{grid-template-columns:repeat(2,1fr)}.about-body{grid-template-columns:1fr}.profile-aside{position:static}}
 </style></head><body>
 <header class="nav"><div class="wrap nav-inner">
 <a class="brand" href="../index.html"><b>Qiang Yu · China Litigation Desk</b><span>Shanghai Ganus Law Firm</span></a>
