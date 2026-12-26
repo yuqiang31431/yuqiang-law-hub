@@ -73,7 +73,9 @@ a.card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
 .faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";color:var(--accent);font-size:1.4rem}.faq[open] summary:after{content:"\2212"}
 .faq-a{padding:0 0 19px}.faq-a p{margin:0;font-size:.96rem}
 .contact-band{background:linear-gradient(135deg,var(--primary),var(--primary2));color:#fff;border-radius:24px;padding:50px;display:grid;grid-template-columns:1.1fr .9fr;gap:42px;align-items:center}
-.contact-band h2{color:#fff}.contact-band p{color:rgba(255,255,255,.8)}
+.contact-band h2{color:#fff}.contact-band p{color:rgba(255,255,255,.84)}
+.contact-band .checks li{color:rgba(255,255,255,.96)}
+.contact-band .tick{background:rgba(255,255,255,.16);color:#f0d488}
 .contact-band .btn{width:100%}.contact-meta{font-size:.9rem;color:rgba(255,255,255,.72);margin-top:16px;display:grid;gap:5px}
 @media(max-width:900px){.contact-band{grid-template-columns:1fr;padding:34px 26px}}
 footer{border-top:1px solid var(--line);padding:44px 0 96px;background:var(--surface)}
@@ -98,13 +100,30 @@ footer p,footer li{font-size:.84rem;color:var(--muted)}footer ul{padding-left:18
 .badge{align-self:flex-start;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;font-weight:800;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:3px 8px;margin-bottom:5px}
 .related{display:flex;flex-wrap:wrap;gap:9px}.related a{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:.86rem;color:var(--muted);font-weight:600}
 .related a:hover{border-color:var(--accent);color:var(--primary)}
+/* ===== premium lawyer profile ===== */
+.about-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:54px;align-items:center}
+.name-cn{font-size:1.35rem;letter-spacing:.34em;color:var(--accent);font-weight:600;margin:.1em 0 .4em}
+.gold-rule{width:66px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--accent),rgba(168,132,47,0));margin:20px 0 22px}
+.stat-strip{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--line);gap:1px;margin-top:32px}
+.stat{background:var(--surface);padding:20px 12px;text-align:center}
+.stat b{display:block;font-family:Georgia,serif;font-size:1.5rem;color:var(--primary);line-height:1.1}
+.stat span{display:block;margin-top:7px;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.portrait-frame{position:relative;max-width:380px;margin:6px auto 0}
+.portrait-frame:before{content:"";position:absolute;right:-16px;top:16px;bottom:-16px;left:16px;border:2px solid var(--accent);border-radius:22px;opacity:.55}
+.portrait-frame img{position:relative;width:100%;border-radius:20px;display:block;box-shadow:var(--shadow);aspect-ratio:2/3;object-fit:cover}
+.about-body{display:grid;grid-template-columns:1.45fr .85fr;gap:36px;align-items:start}
+.profile-aside{display:grid;gap:18px;align-content:start}
+.quote{font-family:Georgia,serif;font-size:1.22rem;line-height:1.55;font-style:italic;color:var(--primary);border-left:3px solid var(--accent);padding:4px 0 4px 24px;margin:24px 0}
+ul.tight{margin:0}ul.tight li{margin-bottom:9px}
+.official-link{font-weight:700;color:var(--primary)}
+@media(max-width:920px){.about-grid{grid-template-columns:1fr;gap:38px}.portrait-frame{max-width:300px}.stat-strip{grid-template-columns:repeat(2,1fr)}.about-body{grid-template-columns:1fr}.profile-aside{position:static}}
 </style></head><body>
 <header class="nav"><div class="wrap nav-inner">
 <a class="brand" href="./index.html"><b>Qiang Yu · China Litigation Desk</b><span>Shanghai Ganus Law Firm</span></a>
 <nav class="nav-links">
 <a href="./index.html">Home</a>
 <a href="./practice-areas/index.html">Practice Areas</a>
-<a href="./about/index.html">About</a>
+<a href="./about/index.html">Lawyer</a>
 <a href="#contact">Contact</a></nav>
 <div class="nav-cta">
 <a class="btn btn-primary btn-sm" href="mailto:13918043509@139.com?subject=Case%20inquiry%3A%20Website%20inquiry&body=Dear Mr. Yu Qiang,%0D%0A%0D%0AI would like an initial assessment of a China legal matter.%0D%0A%0D%0A1. Parties and country of incorporation:%0D%0A2. Matter type, amount and key dates:%0D%0A3. Current stage (pre-dispute / negotiation / arbitration / first instance / appeal / enforcement):%0D%0A4. Desired outcome:%0D%0A%0D%0AKey documents can be attached or shared by secure link.%0D%0A">Email</a>
@@ -136,7 +155,7 @@ footer p,footer li{font-size:.84rem;color:var(--muted)}footer ul{padding-left:18
 <div style="margin-top:30px"><a class="btn btn-primary" href="practice-areas/index.html">Browse all 300 China practice topics</a></div>
 </div></section>
 
-<section><div class="wrap"><div class="section-head"><span class="eyebrow">Representative matters</span>
+<section id="cases"><div class="wrap"><div class="section-head"><span class="eyebrow">Representative matters</span>
 <h2>Cases and clients published by the firm</h2></div>
 <div class="casegrid"><article class="case"><h3>Securities misrepresentation (selected)</h3><ul><li>Jiang v. Shanghai DaZhihui Co., Ltd. (Shanghai Financial Court)</li><li>Wang et al. v. ZhongAnKe / ZhongAnXiao Technology (Shanghai Financial Court)</li><li>Zhao v. Shanghai Feilo Acoustics Co., Ltd. (Shanghai Financial Court)</li><li>Wu v. Gaosheng Holdings (Beijing Financial Court)</li><li>Li v. Zhejiang Xiangyuan Culture Co., Ltd. (Hangzhou Intermediate Court)</li><li>Chen v. Jiangsu Baianli Vision Technology Group (Shenzhen Intermediate Court)</li></ul></article><article class="case"><h3>Fund &amp; wealth-management disputes</h3><ul><li>Li v. an wealth-management company (Pudong New Area People&#x27;s Court)</li><li>Series of fund claims v. a Shanghai asset manager and a securities firm (Hongkou District Court)</li><li>Xu v. a Shenzhen property-investment company (Pudong New Area People&#x27;s Court)</li></ul></article><article class="case"><h3>Finance, guarantee, factoring &amp; leasing</h3><ul><li>An international trust company v. Wang — financial loan (Jing&#x27;an District Court)</li><li>Bank of Shanghai FTZ Branch v. Mao et al. (Pudong New Area People&#x27;s Court)</li><li>China Great Wall Asset Management series of loan/mortgage cases (Changning District Court)</li><li>Commercial factoring dispute (Shanghai Financial Court); financial-leasing series (Jiading District Court)</li></ul></article><article class="case"><h3>Equity, control &amp; governance</h3><ul><li>Shareholder information-rights dispute (Xuhui District Court)</li><li>Equity-transfer disputes (Songjiang/Pudong courts)</li><li>Directors&#x27;-liability dispute (Chuzhou Intermediate Court, Anhui)</li><li>Liquidation-liability and corporate-commingling disputes; partnership-share confirmation</li></ul></article><article class="case"><h3>IP, commercial contracts &amp; construction</h3><ul><li>Computer-software copyright dispute (Supreme People&#x27;s Court)</li><li>Trademark administrative review (Beijing High People&#x27;s Court)</li><li>Trademark infringement for adidas AG (Putuo District Court)</li><li>Patent-contract dispute (SPC / Shanghai IP Court)</li><li>Sales-contract retrial (Supreme People&#x27;s Court); construction dispute (Tianchang, Anhui)</li></ul></article><article class="case"><h3>Retrial, enforcement &amp; criminal defense</h3><ul><li>Sales-contract retrial (Supreme People&#x27;s Court); private-lending retrials (Anhui/Jiangsu High Courts)</li><li>Financial-loan and lease retrials (Shanghai No.2 Intermediate Court)</li><li>Outsider execution-objection and security-realization cases (Jing&#x27;an/Fengxian/Yangpu courts)</li><li>Duty-occupation and fraud defenses resulting in suspended sentences.</li></ul></article></div>
 <p style="font-size:.8rem;margin-top:16px">Case descriptions are reproduced from the lawyer's official firm profile; names are anonymised as published and outcomes depend on the specific facts and evidence.</p>
