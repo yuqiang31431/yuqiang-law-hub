@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yuqiang31431.github.io/yuqiang-law-hub/sitemap.xml
